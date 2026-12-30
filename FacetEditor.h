@@ -2429,7 +2429,7 @@ class KeyswitchSettings final : public juce::Component
         int action;
         l10n::Text name;
         l10n::Text behavior;
-        l10n::Text group {};
+        l10n::Text group;
     };
 
     static constexpr std::array<Row, 10> techniqueRows{{
